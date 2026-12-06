@@ -5,7 +5,7 @@ Welcome to the official portfolio of **Hammad Khaliq**, a BS Artificial Intellig
 
 ## 🔹 About Me
 
-I'm Hammad Khaliq, a 2nd-semester AI undergraduate passionate about AI/ML, deep learning, and automation using tools like **N8N**. I enjoy building real-world solutions—recently developed *OmniTrack*, a GUI-based productivity app in Java. Outside of coding, I love playing chess and exploring new tech challenges.
+I'm Hammad Khaliq, a 5th-semester AI undergraduate passionate about AI/ML, deep learning, and automation using tools like **N8N**. I enjoy building real-world solutions—recently developed *OmniTrack*, a GUI-based productivity app in Java. Outside of coding, I love playing chess and exploring new tech challenges.
 
 ## 🛠️ Technical Skills
 
@@ -37,7 +37,7 @@ Includes:
 
 - **Email**: hammadkhaliq987@gmail.com  
 - **Instagram**: [@voidhammad](https://instagram.com/hl_hammad)  
-- **Phone**: +92 307 4802433  
+- **Phone**: +92 307 4802433 
 
 ---
 
